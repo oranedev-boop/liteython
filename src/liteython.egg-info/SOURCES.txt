@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/liteython/__init__.py
+src/liteython/__main__.py
+src/liteython/liteython.py
+src/liteython.egg-info/PKG-INFO
+src/liteython.egg-info/SOURCES.txt
+src/liteython.egg-info/dependency_links.txt
+src/liteython.egg-info/entry_points.txt
+src/liteython.egg-info/requires.txt
+src/liteython.egg-info/top_level.txt
+tests/test_smoke.py

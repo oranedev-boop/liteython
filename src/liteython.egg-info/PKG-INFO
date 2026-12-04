@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: liteython
+Version: 0.1.0
+Summary: Liteython — 极简 Python 方言，支持内联 C/C++ 与二进制编译
+Author: Liteython
+License: MIT
+Project-URL: Homepage, https://github.com/yourname/liteython
+Project-URL: Repository, https://github.com/yourname/liteython
+Project-URL: Issues, https://github.com/yourname/liteython/issues
+Keywords: language,compiler,interpreter,cffi,nuitka
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3 :: Only
+Classifier: Programming Language :: C
+Classifier: Programming Language :: C++
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: nuitka>=2.0
+Requires-Dist: cffi>=1.16
+Provides-Extra: dev
+Requires-Dist: build>=1.0; extra == "dev"
+Requires-Dist: twine>=5.0; extra == "dev"
+Requires-Dist: pytest>=8.0; extra == "dev"
+
+# liteython
+
+极简 Python 方言，支持内联 C/C++ 与二进制编译。
+
+## 安装
+
+```bash
+pip install liteython

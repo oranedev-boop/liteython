@@ -1,0 +1,7 @@
+nuitka>=2.0
+cffi>=1.16
+
+[dev]
+build>=1.0
+twine>=5.0
+pytest>=8.0
